@@ -2,7 +2,7 @@
   
 🔍 Software Test Engineer passionate about uncovering bugs and ensuring product quality through precise testing practices.
 
-💻 Currently working on Automation Testing, Manual Testing, Selenium WebDriver, Java, and API Testing using Postman, Rest Assured.
+💻 Currently working on Automation Testing, Manual Testing, Selenium WebDriver, Java, and API Testing using Postman.
 
 
 🤝 Open to collaboration on Test Automation Projects and building robust Automation Frameworks.
@@ -14,11 +14,9 @@
 
 ## 🛠️ Tech Stack & Tools:
 
-Automation: Selenium WebDriver, Java, Cucumber BDD, TestNG, Maven
+Automation: Selenium WebDriver, Java, Cucumber BDD, TestNG, Maven, POM
 
 API Testing: Postman, REST Assured
-
-Performance Testing: JMeter
 
 CI/CD & Version Control: Jenkins, Git, GitHub
 
